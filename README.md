@@ -1,36 +1,34 @@
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+I'm+Himasopn;Welcome+to+my+GitHub+Profile;Coding+%7C+Learning+%7C+Building" />
-</p>
+<div align="center">
+
+# Himasopn
+
+**Software Engineer · Systems & Product Builder**
+
+*Designing minimal, reliable software and practical developer tools.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Himasopn-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/Himasopn)
+[![Repositories](https://img.shields.io/badge/Repositories-178%2B-161b22?style=flat-square&logo=git&logoColor=white)](https://github.com/Himasopn?tab=repositories)
+
+</div>
 
 ---
 
-## 🚀 About Me
-- 👤 GitHub User: **Himasopn AS**
-- 💻 I build & explore projects
-- 🌱 Learning new tech every day
+### Focus
 
+- **Product Engineering** — Crafting fast, minimalist, user-first web and application interfaces.
+- **Systems & Automation** — Building developer tooling, APIs, and streamlined workflows.
+- **Continuous Experimentation** — Rapid prototyping, shipping, and iterating across modern stacks.
 
-##  Repository info
+### Engineering Principles
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Himasopn&theme=tokyonight" />
-</p>
+> *Simplicity is achieved by removing what isn't essential.*
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Himasopn&theme=tokyonight" />
-</p>
+- Clean architecture over unnecessary complexity
+- Thoughtful defaults, predictable behavior, and readable code
+- Bias toward shipping, measuring, and refining
 
 ---
 
-## Activity Graph 🌸
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Himasopn&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-</p>
+<div align="center">
+  <sub>Open to meaningful collaborations and building impactful software.</sub>
+</div>
